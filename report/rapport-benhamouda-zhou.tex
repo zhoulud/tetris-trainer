@@ -1,0 +1,132 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{hyperref}
+
+\title{Rapport intermédiaire pour ``Projet de programmation``}
+\author{ZHOU Ludovic, BEN HAMOUDA Taysir}
+
+\begin{document}
+\maketitle
+
+\selectlanguage{french}
+
+\section{Introduction}
+
+\subsection{Objectif du projet}
+L'objectif du projet est de développer un jeu Tétris en implémentant un système d'analyse de partie qui anaylse les coups joués par le joueur et qui lui indique le `meilleur` coup à ce moment précis. Ce projet vise à transformer le jeu Tetris en un véritable outil pédagogique d'aide à la décision. Grâce à une IA optimisée par un algorithme génétique, le logiciel ne se contente plus de laisser jouer l'utilisateur : il enregistre ses actions pour ensuite analyser chaque coup et lui suggérer, par comparaison, la stratégie de placement optimale pour s'améliorer.
+
+\subsection{Métrique}
+Le succès du projet est mésuré selon:
+\begin{enumerate}
+    \item Un score de performance qui s'améliore à travers les générations
+    \item Une durée d'éxécution de l'entraînement de l'algorithme génétique raisonnable
+    \item Un système d'analyse cohérent, qui donne des coups optimaux
+    \item Une interface fluide et intuitive
+\end{enumerate}
+
+\section{Implémentation}
+
+\subsection{Logiciel déjà codé}
+\begin{itemize}
+    \item \textbf{Moteur du jeu}: Le système de gestion des pièces, des collisions, des rotations et de la suppression des lignes 
+    \item \textbf{Algorithme génétique}: Algorithme basé sur des croisements d'une population, la mutation de certains individus de la population et un système de `tournois` qui sélectionne l'individu ayant le meilleur score parmi un groupe réduit de la population comme parent pour un enfant
+    \item \textbf{Analyse de partie}: Système qui, à chaque coup du joueur, propose un coup optimal en calculant la performance pour tous les coups possibles.
+    \item \textbf{Interface graphique}: Un système de menu et de gestion d'états
+\end{itemize}
+
+\subsection{Structure en modules/packages }
+Voici la structure du projet:
+\begin{itemize}
+    \item \textbf{settings.py}: Un fichier qui enregistre les paramètres de notre jeu (taille de la grille, les formes, les couleurs, etc...), facile à mettre à jour
+    \item \textbf{tetrominos.py}: Une classe pour les différentes pièces du jeu
+    \item \textbf{game\_logic.py}: Fichier contenant le moteur du jeu (la gestion des collisions, le score, etc...)
+    \item \textbf{ai.py}: Fichier contenant toute la logique de l'IA (algorithme génétique)
+    \item \textbf{analysis.py}: Fichier contenant le système d'analyse des parties
+    \item \textbf{main.py}: Boucle principale et interface graphique
+    \item \textbf{test\_ai.py}: Un fichier pour tester si l'algorithme génétique marche (et qui l'entraîne en même temps)
+\end{itemize}
+
+\subsection{Représentation des données}
+Voici comment sont manipulées les données dans notre projet:
+\begin{itemize}
+    \item Grilles de jeu: Une matrice de taille COLL * LIGN (10 * 20)
+    \item Les individus de la population: Un dictionnaire afin d'accéder facilement à leurs données
+    \item Données des entraînements: On les enregistre dans un fichier JSON
+\end{itemize}
+
+\subsection{Technologies}
+Notre projet s'appuie principalement sur deux technologies:
+\begin{enumerate}
+    \item \textbf{Python 3}: Tout le programme est codé en python pour sa flexibilité et la simplicité de ses bibliothèques notamment en ce qui concerne la manipulation de données (JSON)
+    \item \textbf{Pygame}: Utilisé pour le rendu graphique
+\end{enumerate}
+
+\section{Jalons}
+
+\subsection{Tâches à réaliser}
+Pour réaliser ce projet et le mener à son terme, voici une liste non-exhaustive des tâches à  réaliser:
+\begin{itemize}
+    \item Code modulaire
+    \item Implémentation du moteur Tétris (mouvement, collision, rotation, etc...)
+    \item Implémentation de l'algorithme génétique
+    \item Trouver une fonction d'évaluation cohérente
+    \item Démo de l'IA qui utilise les poids trouvés par l'algorithme génétique
+    \item Implémentation du système d'analyse de partie coup par coup
+    \item Sauvegarde et chargement des données de l'IA
+    \item Implémentation de tests unitaires
+    \item Documentation complète du code
+    \item Optimiser la vitesse d'entraînement de l'IA (la complexité)
+    \item Trouver les paramètres qui permettent de converger le plus vite possible le score le plus élevé
+    \item Modifier le système d'analyse de partie coup par coup pour qu'il prenne en compte la pièce d'après
+\end{itemize}
+
+\subsection{Tâches effectuées}
+Voici les différentes tâches que nous avons déjà effectuées:
+\begin{itemize}
+    \item Avoir un code modulaire
+    \item Implémentation du moteur Tétris
+    \item Implémentation de l'algorithme génétique
+    \item Trouver une fonction d'évaluation cohérente
+    \item Démo de l'IA
+    \item Implémentation du système d'analyse de partie coup par coup
+    \item Sauvegarde et chargement des données de l'IA
+\end{itemize}
+
+\subsection{Tâches restantes}
+Voici les tâches à effectuées par la suite:
+\begin{itemize}
+    \item Implémentation de tests unitaires
+    \item Avoir une documentation complète du code
+    \item Optimiser la vitesse d'entraînement de l'IA
+    \item Trouver les paramètres optimaux pour la convergence
+    \item Modification du système d'analyse de partie coup par coup
+\end{itemize}
+
+\subsection{Organisation temporelle des tâches}
+Voici comment nous nous sommes organisés:
+\begin{itemize}
+    \item \textbf{Semaine 1-2}: 
+    \begin{itemize}
+        \item Taysir: Implémentation du moteur Tétris et de l'interface graphique
+        \item Ludovic: Recherche appronfondi sur l'algorithme génétique et implémentation de l'algorithme génétique (partiel)
+    \end{itemize}
+    \item \textbf{Semaine 3}: Implémentation final de l'algorithme génétique grâce à l'IA qui teste les poids des individus et qui retourne un score
+    \item \textbf{Semaine 4}: Implémentation du système d'anaylse de partie coup par coup
+\end{itemize}
+
+\subsection{Difficultés rencontrées}
+Pour arriver à l'état actuel de notre projet, nous avons fait et faisons face à divers difficultés:
+\begin{enumerate}
+    \item \textbf{Algorithme génétique}: Bien que nous ayons vu le principe de l'algorithme génétique en cours d'IA et théorie des jeux, nous sommes passés assez vite dessus et vu le principe de l'algorithme que sur des exemples assez simple, sur une petite population et sans paramètre extérieur. Or, dans notre cas, si on applique l'algorithme génétique comme cela, cela prendrait trop de temps à trouver des poids qui maximisent le score, car soit on convergerait trop vite vers des poids qui ne maximise pas forcément le score (en prennant toujours les meilleurs comme parents pour les générations suivantes), soit on risquerait de s'éparpiller sans jamais converger, car une population trop diversifiée et sans pression de sélection efficace se comporterait comme une simple recherche aléatoire.
+    De même pour trouver une fonction d'évaluation qui nous semblait bonne n'a pas été facile. En effet bien que certaines heuristiques semblent évidentes comme la somme des hauteurs (par calonne), les cases vides bloquées/inaccessibles ou bien le nombre de lignes supprimées par un coup, cela nous semblait assez léger et peut être un peu trop simple.
+    \item \textbf{La gestion de recherche des poids (Normalisation et Signes)} : Dans un algo génétique classique, les valeurs mutent de façon assez libre. Mais sur Tetris, nous nous sommes vite rendus compte qu'il fallait encadrer les poids de notre IA. Par exemple, le poids associé aux trous/hauteur doit absolument rester négatif. Si une mutation donne un poids positif, l'IA se met à jouer à l'envers et cherche volontairement à faire des trous pour gagner des points. Pour régler cela, nous avons codé une méthode de normalisation qui passe juste après chaque étape de croisement ou de mutation. Elle force les malus (trous, hauteur, rugosité) à rester sous le zéro, tout en gardant le bonus des lignes complétées en positif. De plus, elle s'assure que la somme absolue de tous les poids est toujours égale à 1.
+    \item \textbf{La rugosité} : Toujours sur la fonction d'évaluation, nous avons eu un gros souci au début : notre algo manquait d'anticipation. Quand on prenait seulement en compte la hauteur, les trous et les lignes, l'algo finissait très souvent par créer des colonnes vides très profondes. Le problème c'est que construire des murs immenses de chaque côté d'une colonne ne génère ni trous fermés, ni lignes complétées. Pour l'algo, la situation semblait sûre car la pénalité n'était pas évidente. Le danger n'était détecté trop tard. C'est pour corriger ce comportement que nous avons ajouté un 4eme paramètre : la rugosité. En calculant la différence de hauteur entre chaque colonne voisine et en la pénalisant, on force l'algo à jouer à plat et à éviter les gros dénivelés.
+\end{enumerate}
+
+\section{Conclusion}
+Pour conclure ce rapport, notre projet est à un stade fonctionnel, la grande partie des fonctionnalités sont implémentées, cependant tout n'est pas encore optimisé et certaines fonctionnalités nécessitent une mise à jour afin d'être plus flexible.
+Pour les semaines et mois à venir, nous devrons peaufiner certains détails et améliorer les algorithmes.
+
+\end{document}

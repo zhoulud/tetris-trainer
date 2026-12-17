@@ -1,0 +1,7 @@
+# config.py
+
+ETAT_MENU = 0
+ETAT_JEU = 1
+ETAT_GAME_OVER = 2
+ETAT_AI_PLAY = 3
+ETAT_ANALYSE = 5

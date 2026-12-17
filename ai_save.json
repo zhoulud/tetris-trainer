@@ -1,0 +1,267 @@
+{
+  "generation": 10,
+  "best_performance": 133133.33333333334,
+  "best_weights": {
+    "hauteur_agregee": -0.030137766587927158,
+    "lignes_completes": 0.2933812353111655,
+    "trous": -0.25072051187325206,
+    "rugosite": -0.03362296282394831,
+    "transitions_lignes": -0.06737410268694789,
+    "transitions_colonnes": -0.23929398221382944,
+    "puits": -0.08546943850292965
+  },
+  "population": [
+    {
+      "performance": 133133.33333333334,
+      "hauteur_agregee": -0.030137766587927158,
+      "lignes_completes": 0.2933812353111655,
+      "trous": -0.25072051187325206,
+      "rugosite": -0.03362296282394831,
+      "transitions_lignes": -0.06737410268694789,
+      "transitions_colonnes": -0.23929398221382944,
+      "puits": -0.08546943850292965
+    },
+    {
+      "performance": 131133.33333333334,
+      "hauteur_agregee": -0.030137766587927158,
+      "lignes_completes": 0.2933812353111655,
+      "trous": -0.25072051187325206,
+      "rugosite": -0.03362296282394831,
+      "transitions_lignes": -0.06737410268694789,
+      "transitions_colonnes": -0.23929398221382944,
+      "puits": -0.08546943850292965
+    },
+    {
+      "performance": 130400.0,
+      "hauteur_agregee": -0.25051074767890374,
+      "lignes_completes": 0.22467034526858212,
+      "trous": -0.19200090935855227,
+      "rugosite": -0.02574834978316582,
+      "transitions_lignes": -0.05836693253211013,
+      "transitions_colonnes": -0.18325051207741277,
+      "puits": -0.06545220330127312
+    },
+    {
+      "performance": 129433.33333333333,
+      "hauteur_agregee": -0.18207033080249352,
+      "lignes_completes": 0.23822512858733813,
+      "trous": -0.20017050847331036,
+      "rugosite": -0.0325263906301229,
+      "transitions_lignes": -0.07448820368516898,
+      "transitions_colonnes": -0.20711129727297534,
+      "puits": -0.06540814054859082
+    },
+    {
+      "performance": 128866.66666666667,
+      "hauteur_agregee": -0.3913583766504508,
+      "lignes_completes": 0.12003449532274774,
+      "trous": -0.19477593572375293,
+      "rugosite": -0.09012314872018617,
+      "transitions_lignes": -0.035653954404818236,
+      "transitions_colonnes": -0.11645756587717714,
+      "puits": -0.05159652330086696
+    },
+    {
+      "performance": 128833.33333333333,
+      "hauteur_agregee": -0.2268835219762086,
+      "lignes_completes": 0.1720965330683875,
+      "trous": -0.1865322256759572,
+      "rugosite": -0.059128289221478315,
+      "transitions_lignes": -0.05727472466166874,
+      "transitions_colonnes": -0.24365016818844262,
+      "puits": -0.05443453720785695
+    },
+    {
+      "performance": 128700.0,
+      "hauteur_agregee": -0.21158560969200133,
+      "lignes_completes": 0,
+      "trous": -0.2652728269874602,
+      "rugosite": -0.06608258700400603,
+      "transitions_lignes": -0.0885147690941094,
+      "transitions_colonnes": -0.24707830750255666,
+      "puits": -0.08153500980139619
+    },
+    {
+      "performance": 128433.33333333333,
+      "hauteur_agregee": -0.16413461609623337,
+      "lignes_completes": 0.245922023596243,
+      "trous": -0.17337926233137646,
+      "rugosite": -0.047131225675728486,
+      "transitions_lignes": -0.08043406307426294,
+      "transitions_colonnes": -0.21967211207920118,
+      "puits": -0.06932669714695461
+    },
+    {
+      "performance": 128433.33333333333,
+      "hauteur_agregee": -0.20078338634753665,
+      "lignes_completes": 0.12187737540437449,
+      "trous": -0.23735462070419147,
+      "rugosite": -0.05025738420397653,
+      "transitions_lignes": -0.0831367081463781,
+      "transitions_colonnes": -0.23164988490863805,
+      "puits": -0.07494064028490471
+    },
+    {
+      "performance": 128333.33333333333,
+      "hauteur_agregee": -0.10346766313302877,
+      "lignes_completes": 0.25603762991338025,
+      "trous": -0.21257286380650273,
+      "rugosite": -0.03888317217535763,
+      "transitions_lignes": -0.08952287685786384,
+      "transitions_colonnes": -0.2322164631812353,
+      "puits": -0.06729933093263149
+    },
+    {
+      "performance": 0,
+      "hauteur_agregee": -0.025790308464142875,
+      "lignes_completes": 0.2510601618136247,
+      "trous": -0.21455336846656833,
+      "rugosite": -0.19300744083737764,
+      "transitions_lignes": -0.05765519769760529,
+      "transitions_colonnes": -0.20477514804895985,
+      "puits": -0.0531583746717213
+    },
+    {
+      "performance": 0,
+      "hauteur_agregee": -0.19139057421188482,
+      "lignes_completes": 0.18027684872514074,
+      "trous": -0.21869046509502504,
+      "rugosite": -0.04135750725887911,
+      "transitions_lignes": -0.07879568658189062,
+      "transitions_colonnes": -0.2193330110992691,
+      "puits": -0.07015590702791055
+    },
+    {
+      "performance": 0,
+      "hauteur_agregee": -0.030822420809844594,
+      "lignes_completes": 0.30004611874906456,
+      "trous": -0.2564162510208267,
+      "rugosite": -0.03438679193463002,
+      "transitions_lignes": 0,
+      "transitions_colonnes": -0.24473013935985247,
+      "puits": -0.08741108908095838
+    },
+    {
+      "performance": 0,
+      "hauteur_agregee": -0.31091771042587407,
+      "lignes_completes": 0.16749015964468625,
+      "trous": -0.18758797175833217,
+      "rugosite": -0.05601576329768631,
+      "transitions_lignes": -0.04566750921924863,
+      "transitions_colonnes": -0.1755097357528576,
+      "puits": -0.056811149901314896
+    },
+    {
+      "performance": 0,
+      "hauteur_agregee": -0.3126890505358364,
+      "lignes_completes": 0.09590563180289871,
+      "trous": -0.15562284096217835,
+      "rugosite": -0.07200694679338616,
+      "transitions_lignes": 0,
+      "transitions_colonnes": -0.09304772268711115,
+      "puits": -0.04122479252899279
+    },
+    {
+      "performance": 0,
+      "hauteur_agregee": -0.1276403110905182,
+      "lignes_completes": 0.23327540454204937,
+      "trous": -0.21891031490536583,
+      "rugosite": -0.04626279953717481,
+      "transitions_lignes": -0.06236908972788853,
+      "transitions_colonnes": -0.24145280498493854,
+      "puits": -0.07008927521206466
+    },
+    {
+      "performance": 0,
+      "hauteur_agregee": -0.11587342493908201,
+      "lignes_completes": 0.05188726802954712,
+      "trous": -0.25526484166210445,
+      "rugosite": -0.048429348777106224,
+      "transitions_lignes": 0,
+      "transitions_colonnes": -0.2758503868658431,
+      "puits": -0.09309596659242406
+    },
+    {
+      "performance": 0,
+      "hauteur_agregee": -0.1523458815665778,
+      "lignes_completes": 0.1993329559296453,
+      "trous": -0.16749105932079164,
+      "rugosite": 0,
+      "transitions_lignes": -0.0623274039581877,
+      "transitions_colonnes": -0.3544152768989949,
+      "puits": -0.05472973432621029
+    },
+    {
+      "performance": 0,
+      "hauteur_agregee": -0.36760322281380003,
+      "lignes_completes": 0.11274849335569792,
+      "trous": 0,
+      "rugosite": -0.08465274259162756,
+      "transitions_lignes": -0.21474343662016465,
+      "transitions_colonnes": -0.10938868078895746,
+      "puits": -0.04846465383907396
+    },
+    {
+      "performance": 0,
+      "hauteur_agregee": -0.01822398353415288,
+      "lignes_completes": 0.1774044797228567,
+      "trous": -0.1516079987786111,
+      "rugosite": 0,
+      "transitions_lignes": -0.3519258537959071,
+      "transitions_colonnes": -0.14469849910622182,
+      "puits": -0.05168245083478204
+    }
+  ],
+  "history": [
+    {
+      "generation": 0,
+      "best_performance": 93533.33333333333,
+      "avg_performance": 15506.666666666666
+    },
+    {
+      "generation": 1,
+      "best_performance": 110966.66666666667,
+      "avg_performance": 41656.66666666667
+    },
+    {
+      "generation": 2,
+      "best_performance": 114333.33333333333,
+      "avg_performance": 65568.33333333334
+    },
+    {
+      "generation": 3,
+      "best_performance": 128333.33333333333,
+      "avg_performance": 81693.33333333334
+    },
+    {
+      "generation": 4,
+      "best_performance": 128333.33333333333,
+      "avg_performance": 94163.33333333334
+    },
+    {
+      "generation": 5,
+      "best_performance": 130400.0,
+      "avg_performance": 105391.66666666667
+    },
+    {
+      "generation": 6,
+      "best_performance": 130400.0,
+      "avg_performance": 114641.66666666667
+    },
+    {
+      "generation": 7,
+      "best_performance": 131133.33333333334,
+      "avg_performance": 104890.0
+    },
+    {
+      "generation": 8,
+      "best_performance": 131133.33333333334,
+      "avg_performance": 113858.33333333333
+    },
+    {
+      "generation": 9,
+      "best_performance": 133133.33333333334,
+      "avg_performance": 102476.66666666666
+    }
+  ]
+}
